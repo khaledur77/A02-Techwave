@@ -1,0 +1,123 @@
+
+.inter-font{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+/* share related */
+.font-clr{
+    color: #ffffff;
+}
+.display-flex{
+    display: flex;
+}
+.display-grid{
+    display: grid;
+}
+.background{
+   background: linear-gradient(to bottom,rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),rgba(145, 0, 248, 1) );  
+}
+.transparent-clr{
+     background: linear-gradient(to bottom,rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),rgba(145, 0, 248, 1) );
+   background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+header{
+    display: flex;
+    flex-direction: column;
+}
+/* nav related */
+.navber{
+    background-color: #1a0b2e;
+    justify-content: space-around;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1600px;
+    align-items: center;
+    border-bottom: 1px solid rgba(65, 37, 103, 1);
+}
+.brand{
+    font-weight: bold;
+}
+.brand-wave{
+   background: linear-gradient(to bottom,rgba(247, 233, 63, 1),rgba(251, 9, 180, 1),rgba(145, 0, 248, 1) );
+   background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+.nav-item{
+    list-style: none;
+    margin-right: 32px;
+}
+.nav-link{
+    text-decoration: none;
+}
+.nav-btn{
+    margin: 24px;
+    border: none;
+    border-radius: 1000px;
+    padding: 12px 16px;
+   display: flex;
+   flex-direction: row;
+   gap: 4px;
+}
+/* banner related */
+.banner{
+    max-width: 1600px;
+    width: 100%;
+    max-height: 760px;
+    height: 100%;
+    margin: 0 auto;
+    background: url(../assets/hero-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    
+}
+.img-box{
+    margin: 101px 625px 309px 625px;
+    position: relative;
+}
+.mic{
+    position: absolute;
+    top: 90px;
+    left: 120px;
+}
+.banner-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 24;
+}
+.banner-container h2{
+    color: rgba(255, 255, 255, 1);
+    font-size: 60px;
+    font-weight: 800;
+    margin-top: 40px;
+    margin-bottom: 8px;
+}
+.banner-p{
+    width: 550px;
+}
+.banner-btns{
+    gap: 8px;
+    margin-bottom: 100px;
+}
+.banner-btn1{
+    padding: 12.5px 20px;
+    gap: 8px;
+    width: 200px;
+    border-radius: 10000px;
+    font-size: 16px;
+    color: #ffffff;
+}
+.banner-btn2{
+    padding: 12.5px 20px;
+     gap: 8px;
+     width: 147px;
+     
+     border: 1px solid var(--#00FF88, rgba(0, 255, 136, 1));
+     border-radius: 10000px;
+}
