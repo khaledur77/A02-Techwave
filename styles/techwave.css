@@ -32,8 +32,8 @@ header{
     background-color: #1a0b2e;
     justify-content: space-around;
     margin: 0 auto;
-    width: 100%;
     max-width: 1600px;
+    width: 90%;
     align-items: center;
     border-bottom: 1px solid rgba(65, 37, 103, 1);
 }
@@ -65,8 +65,7 @@ header{
 .banner{
     max-width: 1600px;
     width: 100%;
-    max-height: 760px;
-    height: 100%;
+   height: 760px;
     margin: 0 auto;
     background: url(../assets/hero-bg.png);
     background-position: center;
@@ -111,13 +110,58 @@ header{
     width: 200px;
     border-radius: 10000px;
     font-size: 16px;
-    color: #ffffff;
 }
 .banner-btn2{
     padding: 12.5px 20px;
      gap: 8px;
      width: 147px;
-     
-     border: 1px solid var(--#00FF88, rgba(0, 255, 136, 1));
+     background-color: transparent;
+     border: 2px solid var(--#00FF88, rgba(0, 255, 136, 1));
      border-radius: 10000px;
+}
+
+/* podcast related */
+.podcast{
+    background: rgba(26, 11, 46, 1);
+    max-width: 1600px;
+    width: 100%;
+    height: 646px;
+    overflow: hidden;
+    margin: auto;
+}
+.podcast-content{
+    margin: 0 auto;
+    justify-items: center;
+    text-align: center;
+    border-bottom: 1px solid #FFFFFF;
+}
+
+.podcast-title{
+    font-size: 48px;
+    font-weight:bold;
+    margin-bottom: 16px;
+}
+.Podcast-info{
+   font-weight: 400;
+   width: 1200px;
+   height: 20px;
+}
+.info{
+    margin-bottom: 80px;
+}
+.podcast-content2{
+   gap: 80px;
+   justify-content: center;
+   margin-top: 80px;
+}
+.ratting{
+    text-align: center;
+    padding: 25px 35px;
+    margin-bottom: 120px;
+}
+.nmbr{
+    color:#00FF88;
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 16px;
 }
