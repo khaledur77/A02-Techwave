@@ -84,11 +84,10 @@ header{
     left: 120px;
 }
 .banner-container{
-    display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    gap: 24;
+    gap: 24px;
 }
 .banner-container h2{
     color: rgba(255, 255, 255, 1);
@@ -164,4 +163,154 @@ header{
     font-size: 48px;
     font-weight: 900;
     margin-bottom: 16px;
+}
+
+/* cards related */
+.carding{
+    background: rgba(35, 14, 61, 1);
+    max-width: 1600px;
+    width: 100%;
+    max-height: 1120px;
+    height: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.cards-title{
+    font-size: 3rem;
+    font-weight: bold;
+    margin-top: 120px;
+    justify-items: center;
+}
+.cards-title h2{
+    font-size: 48px;
+    font-weight:bold;
+}
+.cards{
+     grid-template-columns: repeat(3, 1fr);
+     grid-template-rows: repeat(3, auto);
+     gap: 30px;
+     max-width: 1200px;
+     max-height: 790px;
+     margin: auto;
+     margin-bottom: 120px;
+}
+.card{
+    background: rgba(53, 17, 101, 0.4);
+    border-radius: 40px;
+    padding: 40px;
+    text-align: left;
+    max-width: 790px;
+    max-height: 480px;
+}
+.card1{
+    grid-column: span 1;
+    grid-row: span 2;
+}
+.card2{
+    grid-column: span 2;
+    grid-row: span 1;
+}
+.card img{
+    margin-bottom: 5px;
+}
+.card h4{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 5px;
+    margin-bottom: 5px;
+ }
+.card p{
+    opacity: 0.6;
+ }
+
+ /* feature related */
+ .feature-container{
+    background-color: rgba(26, 11, 46, 1);
+    max-width: 1600px;
+    width: 100%;
+    overflow: hidden;
+    margin: auto;
+ }
+ .all-features{
+    justify-items: center;
+ }
+ .feature-container h2{
+    font-size: 48px;
+    font-weight:bold;
+    margin-top: 120px;
+ }
+ .features{
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+ }
+.feature{
+    background-color: rgba(37, 13, 68, 1);
+    max-width: 380px;
+    border-radius: 24px;
+ }
+.feature iframe{
+    border-radius: 24px 24px 0px 0px;
+    margin-bottom: auto;
+ }
+.feature-info{
+    padding: 24px
+ }
+.feature-info h3{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.feature-info p{
+    opacity: 0.6;
+}
+.green{
+    color: #00FF88;
+    font-weight: 600;
+}
+.time{
+    gap: 5px;
+}
+
+/* host related */
+.host-title{
+    justify-items: center;
+    margin-bottom: 40px;
+}
+.host-title h2{
+    font-size: 48px;
+    font-weight:bold;
+}
+.host-alex{
+    max-width: 1200px;
+    margin: auto;
+    gap: 24px;
+    background: rgba(53, 17, 101, 0.4);
+    border-radius: 40px;
+    padding: 40px;
+}
+.host-alex h3{
+    margin-top: 10px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+.host-alex p{
+    opacity: 0.6;
+    margin-top: 16px;
+}
+.alex-icons{
+    gap: 8px;
+}
+.alex-icons .icon{
+    border: 1px solid rgba(83, 60, 114, 1);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* responsive related */
+@media screen (max-width: ;){
+    
 }
