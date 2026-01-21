@@ -272,6 +272,9 @@ header{
 }
 
 /* host related */
+.host-section{
+    margin-bottom: 120px;
+}
 .host-title{
     justify-items: center;
     margin-bottom: 40px;
@@ -308,6 +311,45 @@ header{
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+/* footer related */
+footer{
+    background-image: url(../assets/footer-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 1600px;
+    width: 100%;
+    max-height: 412px;
+    height: 100%;
+    justify-content: center;
+    margin: auto;
+    overflow: hidden;
+}
+.last-section{
+    text-align: center;
+    justify-items: center;
+    margin: 120px auto;
+}
+.last-section h1{
+    font-weight: bolder;
+    font-size: 6rem;
+    margin-bottom: 10px;
+}
+.ftr-icons{
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+.ftr-icon{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.last-section small{
+    margin-top: 50px;
 }
 
 /* responsive related */
